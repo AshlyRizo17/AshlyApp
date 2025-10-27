@@ -50,12 +50,12 @@ export default function PerfilScreen() {
 const styles = StyleSheet.create({
   container: {
     flexGrow: 1,
-    backgroundColor: "#F5F7FA",
+    backgroundColor: "#b7a7ffff",
     padding: 20,
     alignItems: "center",
   },
   card: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#9469daff",
     borderRadius: 15,
     padding: 20,
     width: "100%",
