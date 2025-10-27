@@ -5,24 +5,25 @@ export default function PerfilScreen() {
   return (
     <ScrollView contentContainerStyle={styles.container}>
       <View style={styles.card}>
-        <Image
-          source={{
-            uri: "../assets/fotoo-jpg", // 🔁 cambia esta URL por tu foto
-          }}
-          style={styles.profileImage}
-        />
-        <Text style={styles.name}>Dana Zarta</Text>
-        <Text style={styles.subtitle}>Desarrollador Frontend | Estudiante SENA</Text>
+            <Image
+        source={require("../assets/fotoo.png")}
+        style={styles.profileImage}
+      />
+        <Text style={styles.name}>Ashly Rizo</Text>
+        <Text style={styles.subtitle}>Desarrollador Frontend | Aprrendiz SENA</Text>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>🩷Sobre mí🩷</Text>
+          <Text style={styles.sectionTitle}>Sobre mí⭐</Text>
           <Text style={styles.text}>
-            Soy uan persona que le gusta la tecnologia y el desarrollo de software. Me gusta siempre aprender cosas nuevas y crear aplicaciones móviles y web que solucionen problemas reales.
+          Soy estudiante, aprendiz del sena  con interés en el desarrollo de proyectos tecnológicos y sostenibles.
+          Me caracterizo por mi responsabilidad, creatividad y compromiso con el trabajo en equipo. Busco aplicar mis 
+          conocimientos académicos para aportar soluciones innovadoras dentro del proyecto y fortalecer mis competencias profesionales.
           </Text>
         </View>
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>🎓 Educación</Text>
+           <Text style={styles.text}>📘 Tecnico en Programacion de Software - SENA</Text>
           <Text style={styles.text}>📘 Tecnólogo en Análisis y Desarrollo de Software - SENA</Text>
           <Text style={styles.text}>💡 Formación en React, React Native, JavaScript, y bases de datos.</Text>
         </View>
@@ -38,8 +39,8 @@ export default function PerfilScreen() {
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>📫 Contacto</Text>
-          <Text style={styles.text}>📧 sofiazarta09@gmail.com</Text>
-          <Text style={styles.text}>🌐 github.com/danazarta09</Text>
+          <Text style={styles.text}>📧 rizoashly17@gmail.com</Text>
+          <Text style={styles.text}>🌐 https://github.com/AshlyRizo17/</Text>
         </View>
       </View>
     </ScrollView>
